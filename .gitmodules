@@ -1,0 +1,6 @@
+[submodule "workatools-backend"]
+	path = workatools-backend
+	url = https://github.com/GabrielRot/workatools-backend.git
+[submodule "workatools-frontend"]
+	path = workatools-frontend
+	url = https://github.com/GabrielRot/workatools-frontend.git
